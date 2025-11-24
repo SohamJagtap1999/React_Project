@@ -16,6 +16,9 @@ const FirstComponent = ({notes,setNotes}) => {
       }
 
       setNotes([...notes,Note]);
+
+      setTitle("")
+      setDescription("")
       
   }
   console.log(notes);
@@ -28,6 +31,7 @@ const FirstComponent = ({notes,setNotes}) => {
         <input 
           type='text'
           id='title'
+          value={title}
           placeholder="Title"
           className="input-h1 mb-5 h-15"
           style={{
@@ -39,6 +43,7 @@ const FirstComponent = ({notes,setNotes}) => {
         <textarea
           typeof=''
           id='description'
+          value={description}
           placeholder="Description"
           className="input-h3 h-15" 
           style={{
