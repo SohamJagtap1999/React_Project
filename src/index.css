@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+    background-image: url("https://cdn.thewirecutter.com/wp-content/media/2023/10/notebooks-2048px-7906.jpg?auto=webp&quality=75&width=1024");
+    background-size: cover;
+}
