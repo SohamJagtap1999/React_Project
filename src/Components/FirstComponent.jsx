@@ -10,7 +10,13 @@ const FirstComponent = ({notes,setNotes}) => {
   console.log("Description:",description)
 
   const handleAddNote = () => {
+      if(title === '' || description === '')
+      {
+        alert("Enter the Title and Description to process")
+      }
+      else{
       const Note = {
+        "noteId" : Date.now(),
         "title" : title,
         "description" : description
       }
@@ -19,15 +25,16 @@ const FirstComponent = ({notes,setNotes}) => {
 
       setTitle("")
       setDescription("")
+    }
       
   }
   console.log(notes);
   return (
     <div>
-    <div className='block mx-auto my-10 bg-gray-90 bg-white/30 backdrop-blur-md rounded-lg w-120 h-auto  p-4 w-64 rounded-lg shadow-sm
+    <div className='block mx-auto my-10 bg-gray-90 bg-white/30 backdrop-blur-md rounded-lg w-100 h-70  p-4 w-64 rounded-lg shadow-sm
     hover:shadow-xl hover:-translate-y-1 hover:scale-[1.02]
     transition duration-300'>
-      <div className='flex  flex-col p-10'>
+      <div className='flex  flex-col p-5'>
         <input 
           type='text'
           id='title'
@@ -54,7 +61,7 @@ const FirstComponent = ({notes,setNotes}) => {
         ></textarea>
       </div>
       <button
-        className='block mx-auto bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-full mb-10 justify-center w-30'
+        className='block mx-auto bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-md mb-10 justify-center w-25'
         onClick={handleAddNote}
       >Save</button>
     </div>

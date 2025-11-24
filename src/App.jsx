@@ -14,7 +14,7 @@ function App() {
       {/* <Navbar /> */}
       <FirstComponent setNotes={setNotes} notes ={notes}/>
       <br />
-      <AllNotes notes={notes}></AllNotes>
+      <AllNotes notes={notes} setNotes={setNotes}></AllNotes>
     </>
   )
 }
