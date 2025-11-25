@@ -12,7 +12,7 @@ const FirstComponent = ({notes,setNotes}) => {
   const handleAddNote = () => {
       if(title === '' || description === '')
       {
-        alert("Enter the Title and Description to process")
+        alert("Please enter both Title and Description")
       }
       else{
       const Note = {
@@ -61,7 +61,7 @@ const FirstComponent = ({notes,setNotes}) => {
         ></textarea>
       </div>
       <button
-        className='block mx-auto bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-md mb-10 justify-center w-25'
+        className='block mx-auto bg-transparent hover:bg-gray-500 text-gray-700 font-bold hover:text-white py-2 px-4  border-3 border-gray-500 hover:border-transparent rounded-md mb-10 justify-center w-25'
         onClick={handleAddNote}
       >Save</button>
     </div>

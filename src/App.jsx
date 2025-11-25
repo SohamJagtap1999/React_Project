@@ -13,7 +13,9 @@ function App() {
     <>
       {/* <Navbar /> */}
       <FirstComponent setNotes={setNotes} notes ={notes}/>
-      <br />
+      {notes.length === 0 && (
+          <p className='text-center font-semibold'>No notes available. Please add a note.</p>
+        )}
       <AllNotes notes={notes} setNotes={setNotes}></AllNotes>
     </>
   )
