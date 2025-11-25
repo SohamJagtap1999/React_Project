@@ -52,7 +52,7 @@ const Card = ({note,deleteNote,editNote}) => {
                ) : ( 
                   <div className = 'flex justify-center gap-5'>
                       <button onClick={() => setisEdit(!isEdit)} className = 'bg-transparent hover:bg-green-300 text-green-400 font-bold hover:text-white py-2 px-4  border-3 border-green-400 hover:border-transparent rounded-md mb-5 justify-end w-25'>Edit</button>
-                      <button onClick={() => deleteNote(note.noteId)} className='bg-transparent hover:bg-red-300 text-red-400 font-bold hover:text-white py-2 px-4  border-3 border-red-400 hover:border-transparent rounded-md mb-5 justify-end w-25'>Close</button>
+                      <button onClick={() => deleteNote(note.noteId)} className='bg-transparent hover:bg-red-300 text-red-400 font-bold hover:text-white py-2 px-4  border-3 border-red-400 hover:border-transparent rounded-md mb-5 justify-end w-25'>Delete</button>
                 </div>
                )} 
             </div>

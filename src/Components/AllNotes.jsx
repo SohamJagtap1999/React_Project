@@ -2,12 +2,6 @@ import {useState} from 'react'
 import Card from './Card'
 const AllNotes = ({notes,setNotes}) => {
  
-
-  // const CloseModel = () => {
-  //   setisEmpty(false)
-    
-  // }
-  //if (!isEmpty) return null;
   const editNote = (id , title, description) => {
 
         console.log(title, description);
@@ -21,13 +15,7 @@ const AllNotes = ({notes,setNotes}) => {
             }
             return note;
         }))
-    // setNotes(prevNotes =>
-    //   prevNotes.map(note =>
-    //     note.noteId === id
-    //       ? { ...note, title, description }  // update only this one
-    //       : note                              // keep others as-is
-    //   )
-    //  );
+    
     }
 
   const deleteNote = (id)=>{
