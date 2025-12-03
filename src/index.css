@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: white;
+  padding: 10px;
+}
+
+body{
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),url('https://repository-images.githubusercontent.com/299409710/b42f7780-0fe1-11eb-8460-e459acd20fb4');
+  /* inset: 0;
+  background: rgba(0,0,0,0.5);  */
+  background-size: cover;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
